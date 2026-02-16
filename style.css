@@ -1,0 +1,681 @@
+* {
+    font-family: Montserrat, Lato;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+}
+
+/** Scrollbar **/
+
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: rgba(41, 41, 41, 0.5);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(100, 100, 100, 0.5);
+}
+
+/** Header **/
+
+header {
+    z-index: 2;
+    position: fixed;
+    width: 100%;
+    font-size: 10px;
+}
+
+nav {
+    backdrop-filter: blur(4px);
+    width: 94%;
+    padding: 20px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+nav div {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    list-style: none;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: aqua;
+    transform: scale(1.1);
+    transition: color 0.3s, transform 0.3s;
+}
+
+.user-pic {
+    max-width: 40px; 
+    cursor: pointer;
+}
+
+nav ul {
+    width: 100%;
+    text-align: right;
+}
+
+nav ul li:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s;
+}
+
+nav ul li {
+    display: inline-block;
+    list-style: none;
+    margin: 10px 45px;
+}
+
+nav ul li a {
+    text-decoration: none;
+}
+
+.navmenubtn {
+    display: none;
+    cursor: pointer;
+}
+
+.navmenubtn div {
+    height: 2px;
+    margin: 6px;
+    background-color: white;
+    transition: background-color 0.3s;
+}
+
+.navmenubtn:hover div {
+    background-color: aqua;
+    
+}
+
+/** Dropwdown Menu **/
+
+.sub-menu-wrap {
+    position: relative;
+    left: 10vh;
+    top: 10vh;
+    width: 320px;
+    max-height: 0px;
+    overflow: hidden;
+    transition: max-height 0.5s;
+}
+
+.sub-menu-wrap.open-menu {
+    max-height: 400px;
+    z-index: 2;
+}
+
+.sub-menu {
+    backdrop-filter: blur(4px);
+    border: solid 1px white;
+    padding: 20px;
+    margin: 10px;
+}
+
+.user-info h2 {
+    padding: 30px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+}
+
+.profilephoto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background-color: white;
+    border: solid 2px;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+}
+
+.user-info img {
+    width: 80px;
+}
+
+.sub-menu-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-size: 15px;
+    margin: 20px;
+}
+
+.sub-menu-link span {
+    transition: transform 0.5s;
+    font-family: 'poppins';
+}
+
+.sub-menu-link p {
+    width: 100%;
+    transition: transform 0.5s;
+}
+
+.sub-menu-link:hover span {
+    transform: translateX(5px);
+    color: aqua;
+}
+
+.sub-menu-link:hover p {
+    font-weight: 600;
+    color: aqua;
+}
+
+.inactive-link {
+    opacity: 0.2;
+    cursor: default;
+}
+
+.blocker {  
+    width: 85%;
+    height: 40%;
+    position: absolute;
+    z-index: 2;
+}
+
+.div-blocker {
+    position: fixed;
+}
+
+.div-blocker.active {
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    z-index: 1;
+}
+
+.container0 {
+    max-width: 0;
+    max-height: 0;
+}
+
+/** Nav Slide Menu **/
+
+.nav-slide-wrapper {
+    display: none;
+    position: fixed;
+    backdrop-filter: blur(4px);
+    border-left: solid 1px white;
+    right: 0;
+    height: 100vh;
+    width: 40%;
+}
+
+.nav-content {
+    height: 100vh;
+}
+
+.nav-content a{
+    display: block;
+    text-align: center;
+    padding: 40px 0px;
+}
+
+.nav-content a:hover {
+    color :aqua;
+    background-color: white;
+}
+
+.nav-content a {
+    top: 100vh;
+}
+
+.bottombtn {
+    margin-top: 25vh;
+}
+
+/** Body Property**/
+
+.container0 {
+    position: fixed;
+    z-index: 2
+}
+
+/** Slider **/
+
+.slider-container {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.slider-content {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+
+.slider {
+    z-index: 1;
+    position: relative;
+}
+
+.list {
+    z-index: 1;
+    display: flex;
+    width: max-content;
+    transition: 1s;
+}
+
+.list img {
+    width: 100vw;   
+    object-fit: cover;
+}
+
+.dots {
+    position: absolute; 
+    color: white;
+    width: 100%;
+    bottom: 8%;
+    display: flex;
+    justify-content: center;
+    z-index: 3;
+}
+
+.dots:hover li {
+    width: 1.5vw;
+    height: 1.5vw;
+    transition: 0.5;
+}
+
+.dots li {
+    list-style: none;
+    width: 1.3vw;
+    height: 1.3vw;
+    background-color: transparent;
+    border: solid 1px white;
+    margin: 1vw;
+    border-radius: 50%; 
+    transition: 1s;
+    cursor: pointer;
+}
+
+.dots li.active {
+    background-color: white;
+}
+
+/** Slider Content **/
+
+.slider-content {
+    text-align: center;
+}
+
+.overlay {
+    position: absolute;
+    background-color: black;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+    animation: fadeOut 3s forwards 1s;
+}
+
+.intro-text {
+    z-index: 3;
+    font-size: 4vw;
+    position: relative;
+    text-align: center;
+}
+
+.home-icon {
+    z-index: 2;
+    position: relative;
+    top: 25%;
+    width: 20vw;
+    animation: slideUp 2s forwards 2s;
+}
+
+.button-slider {
+    margin: 10% 40vw;
+    display: flex;
+    justify-content: space-between;
+}
+
+.button-slider a {
+    position: relative;
+    z-index: 3;
+    text-decoration: none;
+    line-height: 0.5vh;
+    width: 3vw;
+    border: solid 1px white;
+    padding: 0.75vw;
+    border-radius: 40px;
+    font-weight: lighter;
+    transition: all 0.3s;
+}
+
+.button-slider a p {
+    font-size: 0.6vw;
+}
+
+.button-slider a:hover {
+    background-color: white;
+}
+
+.button-slider a:hover p {
+    color: black;
+    font-weight: 300;
+}
+
+/**Button**/
+
+.btn {
+    margin: 50px 0px;
+    display: flex;
+    text-decoration: none;
+    border: solid 1px white;
+    padding: 6px 12px;
+    line-height: 10px;
+    width: 110px;
+    border-radius: 40px;
+    font-size: 10px;
+    font-weight: lighter;
+    transition: all 0.3s;
+    justify-content: center;
+}
+
+.btn:hover p {
+    color: black;
+    font-weight: 300;
+}
+
+.btn:hover {
+    background-color: white;
+}
+
+/**About Us**/
+
+#about-us {
+    height: 80vh;
+}
+
+.aboutus-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    margin: 5vw;
+    width: 90vw;
+    height: 60vh;
+}
+
+.text1-container {
+    width: 50%;
+    height: 100%;
+    margin-right: 20px;
+    overflow: hidden;
+}
+
+.about-us-img {
+    display: flex;
+    flex-direction: row;
+    width: 50%;
+}
+
+.about-us-img div {
+    width: 200px;
+    height: 300px;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+}
+
+.about-us-img div:nth-child(1) {
+    left: 50px;
+    animation: slideUp-AboutUs 2s forwards 2s;
+}
+
+.about-us-img div:nth-child(2) {
+    z-index: 2;
+    animation: slideDown-AboutUs 2s forwards 2s;
+}
+
+.about-us-img div:nth-child(3) {
+    right: 50px;
+    animation: slideUp-AboutUs 2s forwards 2s;
+}
+
+.about-us-img img {
+    width: 100%;
+}
+
+/**Division**/
+
+#Division {
+    height: 100vh;
+}
+
+#Division > h1 {
+    text-align: center;
+}
+
+.division-container {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.division-container div {
+    justify-content: center;
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+.division-box {
+    margin: 0px 5vw;
+}
+
+.division-box > div  {
+    width: 300px;
+    height: 400px;
+    border: 1px solid;
+    display: flex;
+    flex-direction: column;
+}
+
+.division-box div div:nth-child(1) {
+    min-height: 153.02px;
+    max-height: 153.02px;
+}
+
+.division-box div img {
+    width: 100px;
+    margin: 50px 100px;
+}
+
+.division-container div div div div p {
+    margin: 0 auto;
+}
+
+.division-container div div > div {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+
+.division-container div div div .button-box {
+    position: absolute;
+    margin-top: 400px !important;  
+    margin: 0px 75px;
+    background-color: white;
+    border-radius: 20px;
+    width: 150px;
+    height: 50px;
+    cursor: pointer;
+}
+
+.division-container div div div .button-box p {
+    color: black;
+    font-weight: bold;
+}
+
+/**Documentation**/
+
+#Documentation {
+    height: 150vh;
+    overflow: hidden;
+}
+
+.documentation-box {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+.documentation-container {
+    width: 300px;
+    height: 300px;
+    margin: 50vh auto;
+    text-align: center;
+    border: solid 1px;
+}
+
+.documentation-container a {
+    width: 100px;
+    text-decoration: none;
+    border: 1px solid white;
+    border-radius: 20px;
+    display: block;
+    margin: 78px auto;
+    font-weight: lighter;
+    transition: 0.3s;
+}
+
+.documentation-container a:hover {
+    background-color: white ;
+}
+
+.documentation-container a:hover p {
+    font-weight: 500;
+    color: black;
+}
+
+.documentation-container a p {
+    font-size: 10px;
+    padding: 5px;
+}
+
+.documentation-container > p {
+    margin-top: 100px;
+    font-weight: bold;
+}
+
+/** Responsive **/
+
+@media only screen and (max-width: 600px) {
+    nav ul {
+        display: none;
+    }
+
+    .navmenubtn {
+        display: block;
+    }
+
+    .sub-menu-wrap {
+        margin-left: -10px;
+        width: 80%;
+        max-height: 0px;
+    }
+
+    .sub-menu-wrap.open-menu {
+        margin-left: -10px;
+        width: 80%;
+        max-height: 600px;
+    }
+
+    .sub-menu-link {
+        font-size: 20px;
+        margin: 40px;
+    }
+
+    .blocker {
+        height: 50%;
+    }
+}
+
+/**Animation**/
+
+@keyframes fadeOut {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0.7;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(100vh);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(0vh);
+        opacity: 0.5;
+    }
+}
+
+@keyframes slideUp-AboutUs {
+    from {
+        transform: translateY(0px);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-50px);
+        opacity: 0.7;
+    }
+}
+
+@keyframes slideDown-AboutUs {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(50px);
+        opacity: 0.7;
+    }
+}
+
+/**Responsives**/
+
+@media only screen and (min-width: 601px) and (max-width: 768px) {
+    nav ul {
+        display: none;
+    }
+
+    .navmenubtn {
+        display: block;
+    }
+}
+
+@media only screen and (min-width: 769px) and (max-width: 992px) {
+
+}
+
+@media only screen and (min-width: 993px) and (max-width: 1200px) {
+    
+}
+
+
